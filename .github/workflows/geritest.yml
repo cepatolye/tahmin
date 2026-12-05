@@ -37,4 +37,5 @@ jobs:
           git config user.email "cepatolye@users.noreply.github.com"
           git add sonuc/
           git commit -m "Geri test: ${{ inputs.sembol }} ${{ inputs.aralik }}" || echo "değişiklik yok"
+          git pull --rebase origin main
           git push
